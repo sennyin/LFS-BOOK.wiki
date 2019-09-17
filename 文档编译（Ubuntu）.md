@@ -1,0 +1,22 @@
+参考：
+
+> * libxml2
+>   - http://www.linuxfromscratch.org/blfs/view/svn/general/libxml2.html
+> * libxslt
+>   - http://www.linuxfromscratch.org/blfs/view/svn/general/libxslt.html
+> * DocBook DTD
+>   - http://www.linuxfromscratch.org/blfs/view/svn/pst/xml.html
+> * DocBook XSL Stylesheets
+>   - http://www.linuxfromscratch.org/blfs/view/svn/pst/docbook-xsl.html
+> * HTMLTidy
+>   - http://www.linuxfromscratch.org/blfs/view/svn/general/tidy-html5.html
+
+```sh
+sudo apt install -y xsltproc
+sudo apt install -y libxml2-utils
+sudo apt install -y docbook-xml docbook-xsl
+sudo apt install -y tidy
+
+make book
+make nochunks
+```
