@@ -29,4 +29,7 @@ make nochunks
 sudo apt install -y default-jdk
 sudo apt install -y fop
 sudo apt install -y libpdfbox-java
+sudo apt install -y fonts-wqy-microhei fonts-wqy-zenhei
+
+make pdf
 ```
