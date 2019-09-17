@@ -11,6 +11,8 @@
 > * HTMLTidy
 >   - http://www.linuxfromscratch.org/blfs/view/svn/general/tidy-html5.html
 
+**HTML**:
+
 ```sh
 sudo apt install -y xsltproc
 sudo apt install -y libxml2-utils
@@ -20,6 +22,8 @@ sudo apt install -y tidy
 make book
 make nochunks
 ```
+
+**PDF**:
 
 ```sh
 sudo apt install -y default-jdk
