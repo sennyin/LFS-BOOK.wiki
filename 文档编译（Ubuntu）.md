@@ -20,3 +20,9 @@ sudo apt install -y tidy
 make book
 make nochunks
 ```
+
+```sh
+sudo apt install -y default-jdk
+sudo apt install -y fop
+sudo apt install -y libpdfbox-java
+```
